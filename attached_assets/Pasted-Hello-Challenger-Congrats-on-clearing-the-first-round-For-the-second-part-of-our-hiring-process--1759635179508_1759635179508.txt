@@ -1,0 +1,50 @@
+Hello Challenger, 
+Congrats on clearing the first round! For the second part of our hiring process, you will be tested on 
+your ability to pick up a new programming language & navigate documentation. You get 180 minutes 
+to register yourself and solve the question.     
+Instructions 
+1. You will need to solve this using Golang. No other programming language is permitted. Here 
+are a few resources to help:       
+● https://tour.golang.org/list         
+● https://gobyexample.com/         
+2. Go to https://replit.com and create a free account. 
+3. Go to https://replit.com/@sq-dev/Solarwinds-Round-2 and click the “Remix this app” button 
+to fork the starter template. This is your fresh copy of the repl where you can start writing 
+code. Add your name and registration number in the name of the forked repl. 
+4. Make sure to disable AI Autocomplete for the repl. AI generated code, from repl or external 
+AI tools, will not be accepted and might cause your application to be rejected. 
+5. Please use a single main.go file with all your code. 
+6. Fill up our registration form here: https://forms.gle/z3L28t3Ca5HgzruV7 with your repl 
+7. Brownie point instructions are added at the end of the document. (please refer) 
+8. Make sure to join our discord server, within 30 minutes of the test starting, for 
+announcements and support. Invite: https://discord.gg/G4nvzTVx  
+Problem Statement  
+Write a program in Golang that parses the given CSV files to find the following insights: 
+1. Sort and print the top 5 movie titles based on (if there’s a tie, sort it by movie title): 
+a. Duration  
+b. Year of release 
+c. Average rating (consider movies with minimum 5 ratings)
+ d. Number of ratings given 
+2. Print the number of unique raters 
+3. Sort and print the top 5 rater IDs based on: (On tie sort by Rater ID in ascending order) 
+a. Most movies rated 
+b. Highest Average rating given (consider raters with min 5 ratings) 
+4. Print Top Rated movie: (consider movies with minimum 5 ratings ) 
+a. By Director ‘Michael Bay’ 
+b. In ‘Comedy’ 
+c. In the year 2013 
+d. In country India 
+5. Find the favorite movie Genre of the Rater with ID 1040:  (Favorite movie genre is defined as 
+the genre of the movie the rater has rated most number of times) 
+6. Find the highest average rating for a movie genre given by the rater with ID 1040:  (Consider 
+genres with at least 5 ratings) 
+7. Which year had the second-highest number of action movies from the USA that received an 
+average rating of 6.5 or higher and had a runtime of less than 120 minutes? 
+8. Count the number of movies that have received at least five reviews with a rating of 7 or 
+higher. 
+Note: The above output snippets are just examples, they do not conform with the real datasets. 
+Brownie points:  
+● To create an HTTP server that serves all the answers (to below questions) in a json format on 
+the endpoint  
+GET /answers 
+● To list answers for the question number mentioned in query parameters. 
